@@ -1,105 +1,88 @@
 <div align="center">
 
-![Jaime Crow — Engineering Command Center](./assets/engineering-command-center.svg)
+<img src="./assets/engineering-command-center.svg" alt="Jaime Crow — Building intelligent systems. Melbourne, Australia." width="100%">
 
-### Mechatronics Engineer · IT & Networking · Software & IoT
+### Mechatronics Engineer · Software, Automation & IoT · IT & Networking
 
-**Melbourne, Australia** · Building practical solutions across physical and digital systems
+[LinkedIn](https://www.linkedin.com/in/jaimejosecrow/) · [Portfolio repository](https://github.com/JotaC95/portfolio) · [All projects](https://github.com/JotaC95?tab=repositories)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jaimejosecrow/)
-[![Projects](https://img.shields.io/badge/GitHub-Explore%20Projects-172554?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JotaC95?tab=repositories)
-
-</div>
-
----
-
-## `01 // SYSTEM PROFILE`
-
-I'm a mechatronics engineer based in Melbourne, combining hands-on technical troubleshooting with software development, networking and automation. I enjoy turning operational problems into testable systems, from mobile workflows to computer vision and connected devices.
-
-**Interested in:** IT Support · Field Service · Network Technician · Automation · IoT · Technical Software Roles
-
-## `02 // FEATURED MISSIONS`
-
-<table>
-<tr><td width="50%" valign="top">
-
-### 🏨 [HOTELFLOW](https://github.com/JotaC95/HotelApp)
-
-**Hotel operations and mobile workflows**
-
-A prototype for housekeeping, room status, scheduling and operational coordination.
-
-![Python](https://img.shields.io/badge/Python-0b2545?logo=python&logoColor=white) ![Django](https://img.shields.io/badge/Django-0b2545?logo=django&logoColor=white) ![React Native](https://img.shields.io/badge/React_Native-0b2545?logo=react&logoColor=white)
-
-**Status:** Work in progress
-
-</td><td width="50%" valign="top">
-
-### 🐄 [CATTLE VIRTUAL FENCE](https://github.com/JotaC95/cattle_virtual_fence)
-
-**Computer vision and connected systems**
-
-Experimental video backend, zone management and mobile integration for livestock monitoring.
-
-![Python](https://img.shields.io/badge/Python-0b2545?logo=python&logoColor=white) ![WebRTC](https://img.shields.io/badge/WebRTC-0b2545?logo=webrtc&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-0b2545?logo=expo&logoColor=white)
-
-**Status:** Research prototype; not a validated containment system
-
-</td></tr>
-<tr><td width="50%" valign="top">
-
-### 📡 [NETWORK DEVICE DETECTOR](https://github.com/JotaC95/netowrkDeviceDetector)
-
-**Network discovery and diagnostics**
-
-Python ARP discovery with IP/MAC reporting and timestamped CSV exports.
-
-![Python](https://img.shields.io/badge/Python-0b2545?logo=python&logoColor=white) ![Networking](https://img.shields.io/badge/Networking-0b2545?logo=cisco&logoColor=white)
-
-**Status:** Learning and diagnostic tool
-
-</td><td width="50%" valign="top">
-
-### 🏗️ [OSPINING WEB](https://github.com/JotaC95/ospining-web)
-
-**3D engineering visualization**
-
-A conceptual steel-building assembly experience with scroll-driven 3D interaction.
-
-![Next.js](https://img.shields.io/badge/Next.js-0b2545?logo=nextdotjs&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-0b2545?logo=threedotjs&logoColor=white)
-
-**Status:** Interactive prototype; not an approved structural design
-
-</td></tr>
-</table>
-
-## `03 // TECHNICAL SYSTEMS`
-
-**Development**
-
-![Python](https://img.shields.io/badge/Python-142b42?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-142b42?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-142b42?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-142b42?style=flat-square&logo=nextdotjs&logoColor=white) ![Django](https://img.shields.io/badge/Django-142b42?style=flat-square&logo=django&logoColor=white)
-
-**Infrastructure & data**
-
-![Docker](https://img.shields.io/badge/Docker-142b42?style=flat-square&logo=docker&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-142b42?style=flat-square&logo=postgresql&logoColor=white) ![Git](https://img.shields.io/badge/Git-142b42?style=flat-square&logo=git&logoColor=white) ![Networking](https://img.shields.io/badge/Networking-142b42?style=flat-square)
-
-**Hardware, vision & interactive systems**
-
-![Arduino](https://img.shields.io/badge/Arduino-142b42?style=flat-square&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-142b42?style=flat-square) ![OpenCV](https://img.shields.io/badge/OpenCV-142b42?style=flat-square&logo=opencv&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-142b42?style=flat-square&logo=threedotjs&logoColor=white)
-
-## `04 // DEVELOPMENT SIGNAL`
-
-<div align="center">
-
-![GitHub contribution activity](https://github-readme-stats.vercel.app/api?username=JotaC95&show_icons=true&hide_border=true&bg_color=0b1728&title_color=67e8f9&text_color=cbd5e1&icon_color=67e8f9)
+**Open to technical and engineering opportunities in Australia**
 
 </div>
 
-<sub>Live third-party stats may occasionally be unavailable; GitHub itself remains the source of truth for activity. Private contributions and repository visibility can affect displayed totals.</sub>
+## About me
 
-## `05 // CONNECT`
+I'm a mechatronics engineer based in Melbourne. I combine hands-on technical troubleshooting with software development, networking and automation to build practical solutions across physical and digital systems.
 
-[**LinkedIn**](https://www.linkedin.com/in/jaimejosecrow/) · [**Repositories**](https://github.com/JotaC95?tab=repositories)
+- **Current work:** hotel maintenance and technical troubleshooting, including equipment inspections and fault identification.
+- **Education:** Mechatronics Engineering degree; currently completing an Advanced Diploma of Information Technology (Networking).
+- **Focus:** software development, computer vision, IoT, automation, IT support and network diagnostics.
 
-<sub>Some repositories are exploratory prototypes. Project-specific documentation describes scope, limitations and verification status. A final portfolio website will be linked when ready.</sub>
+## Featured projects
+
+### [HotelFlow](https://github.com/JotaC95/HotelApp) — Hotel operations platform
+
+[![HotelFlow architecture: Expo mobile app, Django REST backend and development database](./assets/hotelflow-architecture.svg)](https://github.com/JotaC95/HotelApp#architecture)
+
+A mobile-first prototype for coordinating hotel operations, inspired by practical hospitality workflows.
+
+- Housekeeping tasks and room-status workflows.
+- Staff scheduling and account-related backend modules.
+- REST API schema and Swagger documentation routes.
+
+**Stack:** Python · Django REST Framework · React Native · Expo  
+**Status:** In development; end-to-end workflows still require verification.
+
+[Explore source code](https://github.com/JotaC95/HotelApp) · [Architecture & setup](https://github.com/JotaC95/HotelApp#architecture)
+
+### [Cattle Virtual Fence](https://github.com/JotaC95/cattle_virtual_fence) — Computer vision & livestock monitoring
+
+[![Cattle Virtual Fence architecture: video input, Python vision backend and Expo mobile app](./assets/cattle-architecture.svg)](https://github.com/JotaC95/cattle_virtual_fence#system-overview)
+
+An experimental system for exploring connected livestock monitoring and virtual zones.
+
+- Video processing with a camera or bundled test footage.
+- Zone-state management and updates using Socket.IO.
+- WebRTC video signalling and a React Native mobile interface.
+
+**Stack:** Python · Computer Vision · WebRTC · Socket.IO · Expo  
+**Status:** Research prototype; not validated for animal safety or containment.
+
+[Explore source code](https://github.com/JotaC95/cattle_virtual_fence) · [System overview](https://github.com/JotaC95/cattle_virtual_fence#system-overview)
+
+### More engineering work
+
+| Project | What it demonstrates |
+| --- | --- |
+| [Network Device Detector](https://github.com/JotaC95/netowrkDeviceDetector) | Python / Scapy ARP discovery, IP and MAC reporting, best-effort vendor lookup and timestamped CSV exports for authorised local networks. Educational diagnostic tool. |
+| [Interactive Portfolio](https://github.com/JotaC95/portfolio) | React / Vite portfolio with a serverless AI chat integration. Explore the public source code. |
+| 3D engineering visualisation | Conceptual steel-structure assembly using Next.js, Three.js and scroll-driven interaction. Exploratory work; not a certified structural design. |
+
+## Technical capabilities
+
+| Area | Technologies & practical skills |
+| --- | --- |
+| **Software & AI** | Python, TypeScript, React, React Native, Next.js, Django, REST APIs, OpenCV |
+| **Networking & infrastructure** | TCP/IP, ARP, network diagnostics, Git, Docker, PostgreSQL |
+| **Mechatronics & IoT** | Arduino, ESP32, sensors, electronics troubleshooting, equipment maintenance, Three.js |
+
+## Let's connect
+
+I'm interested in roles across mechatronics, automation, IoT, software development, IT support, networking and field service.
+
+[Connect on LinkedIn](https://www.linkedin.com/in/jaimejosecrow/) · [Explore my repositories](https://github.com/JotaC95?tab=repositories)
+
+## GitHub activity
+
+[View my contribution activity on GitHub](https://github.com/JotaC95?tab=overview)
+
+<details>
+<summary>Optional contribution statistics</summary>
+
+![GitHub contribution statistics](https://github-readme-stats.vercel.app/api?username=JotaC95&show_icons=true&hide_border=true&bg_color=0b1728&title_color=67e8f9&text_color=cbd5e1&icon_color=67e8f9)
+
+<sub>This external statistics service may be unavailable; GitHub's own contribution history is the source of truth.</sub>
+
+</details>
+
+<sub>Architecture diagrams are simplified representations of documented project components, not screenshots. Project-specific READMEs describe current scope, limitations and verification status.</sub>

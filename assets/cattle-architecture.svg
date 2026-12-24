@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="168" viewBox="0 0 900 168" role="img" aria-labelledby="title desc">
+  <title id="title">Cattle Virtual Fence system architecture</title><desc id="desc">Camera or test video is processed by a Python vision backend and communicated through WebRTC to an Expo mobile app.</desc>
+  <rect width="900" height="168" rx="16" fill="#0B1728"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="25" y="30" font-size="14" font-weight="700" letter-spacing="2" fill="#67E8F9">ARCHITECTURE OVERVIEW</text>
+    <rect x="25" y="54" width="260" height="92" rx="12" fill="#142C40" stroke="#3E677D"/>
+    <text x="155" y="89" font-size="23" font-weight="700" text-anchor="middle" fill="#F8FAFC">Video source</text>
+    <text x="155" y="119" font-size="18" text-anchor="middle" fill="#B4C9DA">Camera / test video</text>
+<rect x="320" y="54" width="260" height="92" rx="12" fill="#142C40" stroke="#3E677D"/>
+    <text x="450" y="89" font-size="23" font-weight="700" text-anchor="middle" fill="#F8FAFC">Vision backend</text>
+    <text x="450" y="119" font-size="18" text-anchor="middle" fill="#B4C9DA">Python / zone model</text>
+<rect x="615" y="54" width="260" height="92" rx="12" fill="#142C40" stroke="#3E677D"/>
+    <text x="745" y="89" font-size="23" font-weight="700" text-anchor="middle" fill="#F8FAFC">Mobile app</text>
+    <text x="745" y="119" font-size="18" text-anchor="middle" fill="#B4C9DA">WebRTC / Expo</text>
+    <g fill="none" stroke="#67E8F9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M291 100H314l-7-7m7 7-7 7M586 100H609l-7-7m7 7-7 7"/>
+    </g>
+  </g>
+</svg>
